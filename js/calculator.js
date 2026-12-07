@@ -410,20 +410,20 @@ window.Calculator = {
 
     // 4. Sắp xếp bảng xếp hạng theo yêu cầu:
     // Ưu tiên 1: Trận thắng (ai thắng nhiều hơn ở trên)
-    // Ưu tiên 2: Hệ số (ai hệ số cao hơn ở trên)
-    // Ưu tiên 3: Số trận (ai đánh nhiều hơn ở trên)
+    // Ưu tiên 2: Trận thua (trận thắng bằng nhau thì ai thua ít hơn ở trên)
+    // Ưu tiên 3: Hệ số (ai hệ số cao hơn ở trên)
     players.sort((a, b) => {
       // 1. Trận thắng
       if (b.wins !== a.wins) {
         return b.wins - a.wins;
       }
-      // 2. Hệ số (hiệu số điểm thắng - thua)
+      // 2. Trận thua (thắng bằng nhau -> ai thua ít hơn ở trên)
+      if (a.losses !== b.losses) {
+        return a.losses - b.losses;
+      }
+      // 3. Hệ số (hiệu số điểm thắng - thua)
       if (b.pointDiff !== a.pointDiff) {
         return b.pointDiff - a.pointDiff;
-      }
-      // 3. Số trận (ai đánh nhiều trận hơn ở trên)
-      if (b.matches !== a.matches) {
-        return b.matches - a.matches;
       }
       // 4. Theo tên tiếng Việt
       return a.name.localeCompare(b.name, 'vi');

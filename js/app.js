@@ -473,10 +473,10 @@ window.App = {
             if (diff === 0) diff = a.pointDiff - b.pointDiff;
             break;
           case 'wins':
-            // "Thắng thua khi bấm vào sort thì vẫn là sort theo trận thắng"
+            // "Thắng thua khi bấm vào sort thì vẫn là sort theo trận thắng; bằng nhau ưu tiên thua ít hơn"
             diff = a.wins - b.wins;
+            if (diff === 0) diff = b.losses - a.losses;
             if (diff === 0) diff = a.pointDiff - b.pointDiff;
-            if (diff === 0) diff = a.matches - b.matches;
             break;
           case 'winRate':
             diff = a.winRate - b.winRate;
