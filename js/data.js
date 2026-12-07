@@ -177,6 +177,33 @@ window.PICKLEBALL_DATA = {
         { id: 5, team1: ["Cường", "Tùng"], team2: ["Hoài Anh", "Sơn"], score1: 15, score2: 4, note: "" },
         { id: 6, team1: ["Cường", "Hoài Anh"], team2: ["Sơn", "Khiêm"], score1: 15, score2: 13, note: "" }
       ]
+    },
+    {
+      id: "session-2026-12-06",
+      name: "Buổi thi đấu ngày 06/12/2026",
+      date: "2026-12-06",
+      location: "Sân Pickleball Văn Quán",
+      sheetGid: "521070443",
+      expenses: {
+        court: 200000,
+        water: 160000,
+        balls: 0,
+        beer: 1305000
+      },
+      beerParticipants: [
+        "Khiêm", "Hoài Anh", "Tùng", "Tuấn Anh", "Sơn", "Cường"
+      ],
+      paidMembers: [],
+      extraBets: {},
+      matches: [
+        { id: 1, team1: ["Tuấn Anh", "Đạt"], team2: ["Tùng", "Đức"], score1: 8, score2: 11, note: "" },
+        { id: 2, team1: ["Tuấn Anh", "Sơn"], team2: ["Hoài Anh", "Khiêm"], score1: 8, score2: 11, note: "" },
+        { id: 3, team1: ["Đức", "Đạt"], team2: ["Hoài Anh", "Tùng"], score1: 8, score2: 11, note: "" },
+        { id: 4, team1: ["Tuấn Anh", "Khiêm"], team2: ["Sơn", "Tùng"], score1: 11, score2: 10, note: "" },
+        { id: 5, team1: ["Sơn", "Đạt"], team2: ["Hoài Anh", "Đức"], score1: 6, score2: 11, note: "" },
+        { id: 6, team1: ["Tùng", "Đạt"], team2: ["Hoài Anh", "Sơn"], score1: 11, score2: 5, note: "" },
+        { id: 7, team1: ["Tuấn Anh", "Hoài Anh"], team2: ["Đức", "Sơn"], score1: 11, score2: 8, note: "" }
+      ]
     }
   ]
 };

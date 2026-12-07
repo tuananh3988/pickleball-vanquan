@@ -1803,17 +1803,28 @@ window.App = {
     let colPaidIdx = -1;
     let colYoutubeIdx = -1;
     let colExtraBetIdx = -1;
+    let beerLabelCol = -1;
 
     for (let r = 0; r < lines.length; r++) {
       const row = lines[r];
 
-      // Tìm thông tin chi phí
-      for (let c = 0; c < row.length; c++) {
-        const cell = (row[c] || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-        if (cell === 'san' && row[c + 1]) court = this.parseMoney(row[c + 1]);
-        if (cell === 'nuoc' && row[c + 1]) water = this.parseMoney(row[c + 1]);
-        if (cell === 'bong' && row[c + 1]) balls = this.parseMoney(row[c + 1]);
-        if (cell === 'bia' && row[c + 1]) beer = this.parseMoney(row[c + 1]);
+      // Tìm thông tin chi phí (ở khu vực header phía trên bảng VĐV)
+      if (playerHeaderRowIdx === -1) {
+        for (let c = 0; c < row.length; c++) {
+          const cell = (row[c] || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+          if (cell === 'san' && row[c + 1]) court = this.parseMoney(row[c + 1]);
+          if (cell === 'nuoc' && row[c + 1]) water = this.parseMoney(row[c + 1]);
+          if (cell === 'bong' && row[c + 1]) balls = this.parseMoney(row[c + 1]);
+          if (cell === 'bia') {
+            beerLabelCol = c;
+            if (row[c + 1]) beer = this.parseMoney(row[c + 1]);
+          }
+          // Hỗ trợ trường hợp tăng 2 có nhiều khoản (vd: Bia + chó = Tổng ở cùng cột)
+          if (cell === 'tong' && beerLabelCol !== -1 && c === beerLabelCol && row[c + 1]) {
+            const totalBeerVal = this.parseMoney(row[c + 1]);
+            if (totalBeerVal > 0) beer = totalBeerVal;
+          }
+        }
       }
 
       // Tìm dòng tiêu đề bảng trận đấu: STT, Team 1, Team 2, Kết Quả, Note, Link youtube...
