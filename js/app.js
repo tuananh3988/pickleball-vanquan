@@ -27,8 +27,17 @@ window.App = {
     }
 
     this.initSessionSelect();
+
+    // Mặc định Bảng Xếp Hạng hiển thị tháng hiện tại (vd: tháng 12 -> Tháng 12, sang tháng 1 -> Tháng 1)
+    const now = new Date();
+    this.currentFilter = {
+      type: 'month',
+      year: now.getFullYear(),
+      month: now.getMonth() + 1
+    };
+
     this.renderTimeFilterButtons();
-    this.renderLeaderboard();
+    this.setTimeFilter('month', this.currentFilter.year, this.currentFilter.month);
     this.renderSessionDetail();
     this.renderPairs();
     this.renderBeerLeaderboard();
