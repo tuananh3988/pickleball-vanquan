@@ -827,6 +827,7 @@ window.App = {
     // Khởi tạo chữ viết tắt tương ứng cho từng VĐV
     if (trimmed === 'Tùng 86') initials = 'T86';
     else if (trimmed === 'Tùng 89') initials = 'T89';
+    else if (trimmed === 'Tùng 95') initials = 'T95';
     else if (trimmed === 'Tùng') initials = 'T';
     else if (trimmed === 'Luân') initials = 'L';
     else if (trimmed === 'Đạt') initials = 'Đ';
@@ -855,6 +856,7 @@ window.App = {
     const colorMap = {
       'Tùng 86': 'bg-[#e2e8dd] text-[#3d5236]',
       'Tùng 89': 'bg-[#e4e7e2] text-[#42523f]',
+      'Tùng 95': 'bg-[#fce4ec] text-[#880e4f]',
       'Tùng': 'bg-[#fceadc] text-[#924b1f]',
       'Luân': 'bg-[#fae5d9] text-[#9c4d21]',
       'Đạt': 'bg-[#e3e8ea] text-[#37525a]',
@@ -958,7 +960,7 @@ window.App = {
             <span class="font-bold text-slate-900">${Calculator.formatCurrency(summary.remainingPickExpense)}</span>
           </div>
           <div class="flex items-center justify-between">
-            <span class="text-slate-500 font-normal">Chia đều ${summary.totalPlayers} người</span>
+            <span class="text-slate-500 font-normal">Chia đều ${summary.totalPickPlayers || summary.totalPlayers} người</span>
             <span class="font-bold text-slate-900">${Calculator.formatCurrency(summary.pickPerPerson)}</span>
           </div>
 

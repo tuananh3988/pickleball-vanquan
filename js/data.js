@@ -204,6 +204,35 @@ window.PICKLEBALL_DATA = {
         { id: 6, team1: ["Tùng", "Đạt"], team2: ["Hoài Anh", "Sơn"], score1: 11, score2: 5, note: "" },
         { id: 7, team1: ["Tuấn Anh", "Hoài Anh"], team2: ["Đức", "Sơn"], score1: 11, score2: 8, note: "" }
       ]
+    },
+    {
+      id: "session-2026-12-13",
+      name: "Buổi thi đấu ngày 13/12/2026",
+      date: "2026-12-13",
+      location: "Sân Pickleball Văn Quán",
+      sheetGid: "1151373052",
+      expenses: {
+        court: 200000,
+        water: 110000,
+        balls: 0,
+        beer: 1055000
+      },
+      beerParticipants: [
+        "Cường", "Tùng", "Tùng 95", "Bình", "Hoài Anh"
+      ],
+      paidMembers: [],
+      extraBets: {},
+      matches: [
+        { id: 1, team1: ["Tùng 95", "Hoài Anh"], team2: ["Cường", "Bình"], score1: 11, score2: 8, note: "" },
+        { id: 2, team1: ["Tuấn Anh", "Bình"], team2: ["Cường", "Tùng"], score1: 8, score2: 11, note: "" },
+        { id: 3, team1: ["Tuấn Anh", "Hoài Anh"], team2: ["Tùng 95", "Tiến"], score1: 0, score2: 11, note: "" },
+        { id: 4, team1: ["Tùng", "Hoài Anh"], team2: ["Tiến", "Bình"], score1: 8, score2: 11, note: "" },
+        { id: 5, team1: ["Tùng", "Tùng 95"], team2: ["Tuấn Anh", "Cường"], score1: 8, score2: 11, note: "" },
+        { id: 6, team1: ["Cường", "Tiến"], team2: ["Hoài Anh", "Bình"], score1: 11, score2: 6, note: "" },
+        { id: 7, team1: ["Bình", "Tùng"], team2: ["Tùng 95", "Tuấn Anh"], score1: 11, score2: 9, note: "" },
+        { id: 8, team1: ["Tuấn Anh", "Tiến"], team2: ["Cường", "Hoài Anh"], score1: 11, score2: 6, note: "" },
+        { id: 9, team1: ["Hoài Anh", "Tiến"], team2: ["Bình", "Tùng 95"], score1: 11, score2: 8, note: "" }
+      ]
     }
   ]
 };
