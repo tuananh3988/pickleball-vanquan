@@ -846,6 +846,7 @@ window.App = {
     else if (trimmed === 'Vững') initials = 'V';
     else if (trimmed === 'Tín') initials = 'Tín';
     else if (trimmed === 'Dũng') initials = 'D';
+    else if (trimmed === 'Minh') initials = 'M';
     else {
       const parts = trimmed.split(/\s+/);
       if (parts.length === 1) initials = parts[0].charAt(0).toUpperCase();
@@ -875,7 +876,8 @@ window.App = {
       'Hưng': 'bg-[#fff2cc] text-[#7f6000]',
       'Vững': 'bg-[#ead1dc] text-[#4c1130]',
       'Tín': 'bg-[#d9d2e9] text-[#20124d]',
-      'Dũng': 'bg-[#e6f4ea] text-[#137333]'
+      'Dũng': 'bg-[#e6f4ea] text-[#137333]',
+      'Minh': 'bg-[#e0f2fe] text-[#0369a1]'
     };
 
     const bgClass = colorMap[trimmed] || 'bg-stone-200 text-stone-700';

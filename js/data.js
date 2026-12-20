@@ -233,6 +233,41 @@ window.PICKLEBALL_DATA = {
         { id: 8, team1: ["Tuấn Anh", "Tiến"], team2: ["Cường", "Hoài Anh"], score1: 11, score2: 6, note: "" },
         { id: 9, team1: ["Hoài Anh", "Tiến"], team2: ["Bình", "Tùng 95"], score1: 11, score2: 8, note: "" }
       ]
+    },
+    {
+      id: "session-2026-12-20",
+      name: "Buổi thi đấu ngày 20/12/2026",
+      date: "2026-12-20",
+      location: "Sân Pickleball Văn Quán",
+      sheetGid: "1888864588",
+      expenses: {
+        court: 400000,
+        water: 160000,
+        balls: 70000,
+        beer: 0
+      },
+      beerParticipants: [],
+      paidMembers: [],
+      extraBets: {
+        "Tuấn Anh": 10000,
+        "Hoài Anh": 10000
+      },
+      matches: [
+        { id: 1, team1: ["Tuấn Anh", "Hưng"], team2: ["Hoài Anh", "Đạt"], score1: 11, score2: 4, note: "" },
+        { id: 2, team1: ["Cường", "Bình"], team2: ["Hoài Anh", "Minh"], score1: 11, score2: 8, note: "" },
+        { id: 3, team1: ["Hưng", "Đức"], team2: ["Bình", "Đạt"], score1: 7, score2: 11, note: "" },
+        { id: 4, team1: ["Tuấn Anh", "Hoài Anh"], team2: ["Cường", "Minh"], score1: 11, score2: 2, note: "" },
+        { id: 5, team1: ["Tuấn Anh", "Cường"], team2: ["Đức", "Bình"], score1: 2, score2: 11, note: "" },
+        { id: 6, team1: ["Đạt", "Minh"], team2: ["Hưng", "Hoài Anh"], score1: 11, score2: 6, note: "" },
+        { id: 7, team1: ["Tuấn Anh", "Bình"], team2: ["Cường", "Đức"], score1: 5, score2: 11, note: "" },
+        { id: 8, team1: ["Hưng", "Cường"], team2: ["Hoài Anh", "Đức"], score1: 11, score2: 5, note: "" },
+        { id: 9, team1: ["Bình", "Minh"], team2: ["Tuấn Anh", "Đạt"], score1: 11, score2: 10, note: "" },
+        { id: 10, team1: ["Cường", "Hoài Anh"], team2: ["Đức", "Đạt"], score1: 11, score2: 3, note: "" },
+        { id: 11, team1: ["Tuấn Anh", "Minh"], team2: ["Bình", "Hưng"], score1: 11, score2: 6, note: "" },
+        { id: 12, team1: ["Hưng", "Đạt"], team2: ["Bình", "Hoài Anh"], score1: 10, score2: 11, note: "" },
+        { id: 13, team1: ["Tuấn Anh", "Đức"], team2: ["Hưng", "Minh"], score1: 11, score2: 8, note: "" },
+        { id: 14, team1: ["Minh", "Đức"], team2: ["Đạt", "Cường"], score1: 3, score2: 11, note: "" }
+      ]
     }
   ]
 };
